@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Baranyai_Robert_Eduard_Lab4.ListPage"
+             Title=""
+             BackgroundColor="LightBlue">
+    <StackLayout Margin="20">
+        <Editor Placeholder="Enter the shopping list name" Text="{Binding Name}" HeightRequest="30" TextColor="Black" />
+        <Editor Placeholder="Enter the shopping list items" Text="{Binding Description}" HeightRequest="300" TextColor="Black" />
+        <Editor Placeholder="Enter the shop's address" Text="{Binding Address}" HeightRequest="50" TextColor="Black" />
+        <Grid>
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*" />
+                <ColumnDefinition Width="*" />
+            </Grid.ColumnDefinitions>
+            <Button Text="Save" Clicked="OnSaveButtonClicked" />
+            <Button Grid.Column="1" Text="Delete" Clicked="OnDeleteButtonClicked"/>
+        </Grid>       
+    </StackLayout>
+</ContentPage>
